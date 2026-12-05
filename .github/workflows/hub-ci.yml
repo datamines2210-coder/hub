@@ -1,0 +1,59 @@
+name: HUB CI
+
+on:
+  push:
+    branches:
+      - develop
+      - staging
+      - main
+      - 'governance/**'
+  pull_request:
+    branches:
+      - develop
+      - staging
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: hub-ci-validate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+
+      - name: Python 3.11
+        uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.11'
+
+      - name: Validate promotion source
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_REF: ${{ github.base_ref }}
+          HEAD_REF: ${{ github.head_ref }}
+          HEAD_REPO: ${{ github.event.pull_request.head.repo.full_name }}
+          BASE_REPO: ${{ github.repository }}
+        run: |
+          test "$HEAD_REPO" = "$BASE_REPO"
+          case "$BASE_REF" in
+            main) test "$HEAD_REF" = staging ;;
+            staging) test "$HEAD_REF" = develop ;;
+            develop)
+              case "$HEAD_REF" in
+                feature/*|hotfix/*|governance/*|fix/*) ;;
+                *) exit 1 ;;
+              esac
+              ;;
+            *) exit 1 ;;
+          esac
+
+      - name: Source validation
+        run: python scripts/hub_ci_validate.py

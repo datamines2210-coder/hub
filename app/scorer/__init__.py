@@ -1,0 +1,1 @@
+"""Independent Badminton Scorer service."""

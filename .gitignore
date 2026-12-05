@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.env*
+*.db*
+*.sqlite*
+*.pem
+*.key
+*.log
+*.zip
+*.tar*
+/scorer_data/
+/sports_data/
+/travel_data/
+/tmp/
+/artifacts/
+/uploads/

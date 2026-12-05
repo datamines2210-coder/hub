@@ -1,0 +1,429 @@
+{
+  "format": "community-full-release-v1",
+  "version": "2026.10.20",
+  "created_utc": "2026-10-20T08:18:24.317315+00:00",
+  "entrypoint": "app.community_main:app",
+  "files": [
+    {
+      "path": "app/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "app/common/__init__.py",
+      "sha256": "363aac80770e638fc0a909d390c5607d3120d8f25b0af4b1fe83966689a15343",
+      "bytes": 73
+    },
+    {
+      "path": "app/common/common/__init__.py",
+      "sha256": "363aac80770e638fc0a909d390c5607d3120d8f25b0af4b1fe83966689a15343",
+      "bytes": 73
+    },
+    {
+      "path": "app/common/common/security.py",
+      "sha256": "44f1c4f34d6b7b04f42bb426c0d797bf1d974aab2c2dac19fd4bead0c87eacb8",
+      "bytes": 923
+    },
+    {
+      "path": "app/common/common/service_identity.py",
+      "sha256": "49ae6d4d6dee2585428440201848d1ae17a542e39680410801cd7e89ee1961b5",
+      "bytes": 6023
+    },
+    {
+      "path": "app/common/security.py",
+      "sha256": "44f1c4f34d6b7b04f42bb426c0d797bf1d974aab2c2dac19fd4bead0c87eacb8",
+      "bytes": 923
+    },
+    {
+      "path": "app/common/service_identity.py",
+      "sha256": "49ae6d4d6dee2585428440201848d1ae17a542e39680410801cd7e89ee1961b5",
+      "bytes": 6023
+    },
+    {
+      "path": "app/community_main.py",
+      "sha256": "5267044f8d8e168915a7d8e295e14bc61e2b66165279c37ade087c69ca71525d",
+      "bytes": 2189
+    },
+    {
+      "path": "app/community_main_6.28_10_19_2026.py",
+      "sha256": "8bac52207f579d806ba182a0de6790c7c55440e51bc9a620f30857ea35c81b38",
+      "bytes": 2088
+    },
+    {
+      "path": "app/scorer/__init__.py",
+      "sha256": "3b7fececacdc8d416bdd63926b9eac334cc75a122095d2d29f2d4a0ab047fb9f",
+      "bytes": 44
+    },
+    {
+      "path": "app/scorer/auth.py",
+      "sha256": "6d24fcb0649bd4174b7de29974d8effc16a2348a41e3b1632ac606600f79342a",
+      "bytes": 5087
+    },
+    {
+      "path": "app/scorer/core/__init__.py",
+      "sha256": "44b7e4c3365d719418a9d461200996d685f461b147830cc79e47d04b97ebbc4e",
+      "bytes": 63
+    },
+    {
+      "path": "app/scorer/core/administration.py",
+      "sha256": "c4d2d8b97e3308874ffdc5f05456437b8caf62beab5c2ac601fd417af79d03f0",
+      "bytes": 526
+    },
+    {
+      "path": "app/scorer/core/persistence.py",
+      "sha256": "4bafa275f0f6c7b131072a9c8ba2d0f0509ffade01d76b757ebeddd93103f1d7",
+      "bytes": 282
+    },
+    {
+      "path": "app/scorer/database.py",
+      "sha256": "f5f6bb7819bf65c14b6c28dde68efdea153af74e4d316d0843d1a9441a14c074",
+      "bytes": 68088
+    },
+    {
+      "path": "app/scorer/engines/__init__.py",
+      "sha256": "30efff43b1ec508d0f9790f5ad84e07f1a8e0e0f7694c689376aa5037c49a0f9",
+      "bytes": 60
+    },
+    {
+      "path": "app/scorer/engines/expenses/__init__.py",
+      "sha256": "4c6707b989be13bccc4794f40638c076cd75f329e1c9dac3455e1691187877a2",
+      "bytes": 69
+    },
+    {
+      "path": "app/scorer/engines/expenses/calculations.py",
+      "sha256": "9c7bbb41786f5f6ac35512f2e6f6a4a15409b42abfa78960f7bcfa30757854cb",
+      "bytes": 1921
+    },
+    {
+      "path": "app/scorer/engines/expenses/contracts.py",
+      "sha256": "39622185041be00f4a2f2e627ae9270f7b2250ca3a422b820282c31915121d1d",
+      "bytes": 231
+    },
+    {
+      "path": "app/scorer/engines/expenses/service.py",
+      "sha256": "065e83c89f0887d094e8b7858eeb7922850ebc59ab3254ffc34d352df476e956",
+      "bytes": 13896
+    },
+    {
+      "path": "app/scorer/engines/matches/__init__.py",
+      "sha256": "9c953eacf334f9ab81d62500e28c83d32f04ffeadb7451c1615ac476b3dcfa27",
+      "bytes": 68
+    },
+    {
+      "path": "app/scorer/engines/matches/contracts.py",
+      "sha256": "7640b987d60acc129cbea424026dd7eebd9255bf47ca4da1d441061a23b122dc",
+      "bytes": 399
+    },
+    {
+      "path": "app/scorer/engines/matches/repository.py",
+      "sha256": "cac9d8f8c34fc6312d068c763074b2f437025c9fac63ede7fd83ce8254f4b487",
+      "bytes": 1150
+    },
+    {
+      "path": "app/scorer/engines/matches/service.py",
+      "sha256": "c70d530c28cc6178b7f33a15d52e0a50d843a9ece216641d822c0df1327835e7",
+      "bytes": 250
+    },
+    {
+      "path": "app/scorer/engines/statistics/__init__.py",
+      "sha256": "5e565278cd41779c394fa63dba7286c1896a7b2088344fd78f61290237081fce",
+      "bytes": 71
+    },
+    {
+      "path": "app/scorer/engines/statistics/contracts.py",
+      "sha256": "e25c89105c7bdb06284c163282caf2016dc43e68aaf89603a208fa55407b110c",
+      "bytes": 211
+    },
+    {
+      "path": "app/scorer/engines/statistics/repository.py",
+      "sha256": "ce5eaf79d8939af3e751b225c5b1e12acfdbd8880b30fd1d978447bc77c868aa",
+      "bytes": 281
+    },
+    {
+      "path": "app/scorer/engines/statistics/service.py",
+      "sha256": "50901e388d1fb1834e3593c5f90adcc217e3fad86f09232816099514db590a23",
+      "bytes": 10932
+    },
+    {
+      "path": "app/scorer/expense_scheduler.py",
+      "sha256": "f86cc153d6bbf6713196bacb29a60c9742b1d77802e31edb0ebc0edca6d54738",
+      "bytes": 1653
+    },
+    {
+      "path": "app/scorer/router.py",
+      "sha256": "4b72f22f019dace85fcfb18b60d9c4f9d249d093ec6ae3e8951137ba53145595",
+      "bytes": 119239
+    },
+    {
+      "path": "app/scorer/scorer/__init__.py",
+      "sha256": "3b7fececacdc8d416bdd63926b9eac334cc75a122095d2d29f2d4a0ab047fb9f",
+      "bytes": 44
+    },
+    {
+      "path": "app/scorer/scorer/auth.py",
+      "sha256": "6d24fcb0649bd4174b7de29974d8effc16a2348a41e3b1632ac606600f79342a",
+      "bytes": 5087
+    },
+    {
+      "path": "app/scorer/scorer/core/__init__.py",
+      "sha256": "44b7e4c3365d719418a9d461200996d685f461b147830cc79e47d04b97ebbc4e",
+      "bytes": 63
+    },
+    {
+      "path": "app/scorer/scorer/core/administration.py",
+      "sha256": "c4d2d8b97e3308874ffdc5f05456437b8caf62beab5c2ac601fd417af79d03f0",
+      "bytes": 526
+    },
+    {
+      "path": "app/scorer/scorer/core/persistence.py",
+      "sha256": "4bafa275f0f6c7b131072a9c8ba2d0f0509ffade01d76b757ebeddd93103f1d7",
+      "bytes": 282
+    },
+    {
+      "path": "app/scorer/scorer/database.py",
+      "sha256": "f5f6bb7819bf65c14b6c28dde68efdea153af74e4d316d0843d1a9441a14c074",
+      "bytes": 68088
+    },
+    {
+      "path": "app/scorer/scorer/engines/__init__.py",
+      "sha256": "30efff43b1ec508d0f9790f5ad84e07f1a8e0e0f7694c689376aa5037c49a0f9",
+      "bytes": 60
+    },
+    {
+      "path": "app/scorer/scorer/engines/expenses/__init__.py",
+      "sha256": "4c6707b989be13bccc4794f40638c076cd75f329e1c9dac3455e1691187877a2",
+      "bytes": 69
+    },
+    {
+      "path": "app/scorer/scorer/engines/expenses/calculations.py",
+      "sha256": "9c7bbb41786f5f6ac35512f2e6f6a4a15409b42abfa78960f7bcfa30757854cb",
+      "bytes": 1921
+    },
+    {
+      "path": "app/scorer/scorer/engines/expenses/contracts.py",
+      "sha256": "39622185041be00f4a2f2e627ae9270f7b2250ca3a422b820282c31915121d1d",
+      "bytes": 231
+    },
+    {
+      "path": "app/scorer/scorer/engines/expenses/service.py",
+      "sha256": "065e83c89f0887d094e8b7858eeb7922850ebc59ab3254ffc34d352df476e956",
+      "bytes": 13896
+    },
+    {
+      "path": "app/scorer/scorer/engines/matches/__init__.py",
+      "sha256": "9c953eacf334f9ab81d62500e28c83d32f04ffeadb7451c1615ac476b3dcfa27",
+      "bytes": 68
+    },
+    {
+      "path": "app/scorer/scorer/engines/matches/contracts.py",
+      "sha256": "7640b987d60acc129cbea424026dd7eebd9255bf47ca4da1d441061a23b122dc",
+      "bytes": 399
+    },
+    {
+      "path": "app/scorer/scorer/engines/matches/repository.py",
+      "sha256": "cac9d8f8c34fc6312d068c763074b2f437025c9fac63ede7fd83ce8254f4b487",
+      "bytes": 1150
+    },
+    {
+      "path": "app/scorer/scorer/engines/matches/service.py",
+      "sha256": "c70d530c28cc6178b7f33a15d52e0a50d843a9ece216641d822c0df1327835e7",
+      "bytes": 250
+    },
+    {
+      "path": "app/scorer/scorer/engines/statistics/__init__.py",
+      "sha256": "5e565278cd41779c394fa63dba7286c1896a7b2088344fd78f61290237081fce",
+      "bytes": 71
+    },
+    {
+      "path": "app/scorer/scorer/engines/statistics/contracts.py",
+      "sha256": "e25c89105c7bdb06284c163282caf2016dc43e68aaf89603a208fa55407b110c",
+      "bytes": 211
+    },
+    {
+      "path": "app/scorer/scorer/engines/statistics/repository.py",
+      "sha256": "ce5eaf79d8939af3e751b225c5b1e12acfdbd8880b30fd1d978447bc77c868aa",
+      "bytes": 281
+    },
+    {
+      "path": "app/scorer/scorer/engines/statistics/service.py",
+      "sha256": "50901e388d1fb1834e3593c5f90adcc217e3fad86f09232816099514db590a23",
+      "bytes": 10932
+    },
+    {
+      "path": "app/scorer/scorer/expense_scheduler.py",
+      "sha256": "f86cc153d6bbf6713196bacb29a60c9742b1d77802e31edb0ebc0edca6d54738",
+      "bytes": 1653
+    },
+    {
+      "path": "app/scorer/scorer/router.py",
+      "sha256": "4b72f22f019dace85fcfb18b60d9c4f9d249d093ec6ae3e8951137ba53145595",
+      "bytes": 119239
+    },
+    {
+      "path": "app/sports/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "app/sports/database.py",
+      "sha256": "aad87f242a3aeb7912348e4bd61fd197d3890c7fd9d0cd6a8dc7d9775f906d2d",
+      "bytes": 8464
+    },
+    {
+      "path": "app/sports/router.py",
+      "sha256": "96f67e3196f02c3426b7147986abc062562fb515cc5e0247ba063cfe5d6a231d",
+      "bytes": 8900
+    },
+    {
+      "path": "app/sports/sports/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "app/sports/sports/database.py",
+      "sha256": "b664f08003fee3b68b4eb27285bb481ea1b64a6604920e0ba6a23b9956790379",
+      "bytes": 8048
+    },
+    {
+      "path": "app/sports/sports/router.py",
+      "sha256": "0d6abbc213425d9c14849d37ebde68cfa9ec91ffbebb85c71086181e2076009d",
+      "bytes": 6641
+    },
+    {
+      "path": "app/travel/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "app/travel/database.py",
+      "sha256": "c77d63ca4fc7ffb18d8447154c297db9f55b52513a08c649c93942faf61546e5",
+      "bytes": 6000
+    },
+    {
+      "path": "app/travel/router.py",
+      "sha256": "7dfb75c84d38d13af1a1504a025e68059125d4defdd6f0bca5e04f78ee2f95d7",
+      "bytes": 5648
+    },
+    {
+      "path": "app/travel/travel/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "app/travel/travel/database.py",
+      "sha256": "c77d63ca4fc7ffb18d8447154c297db9f55b52513a08c649c93942faf61546e5",
+      "bytes": 6000
+    },
+    {
+      "path": "app/travel/travel/router.py",
+      "sha256": "7dfb75c84d38d13af1a1504a025e68059125d4defdd6f0bca5e04f78ee2f95d7",
+      "bytes": 5648
+    },
+    {
+      "path": "static/scorer.html",
+      "sha256": "c4365dc15a9c1a335812466e147e68807f7ffd2eaf5141962a151b74dfc3935f",
+      "bytes": 230049
+    },
+    {
+      "path": "static/sports.html",
+      "sha256": "dd42f479fc851ea94856b453a391b4ae7fbfddbcbc950b10163a5e454c6f7d8f",
+      "bytes": 25868
+    },
+    {
+      "path": "static/travel.html",
+      "sha256": "2b21adb65b32b53340cc440c32f7c7df84f687c82335cff44bda0f50482054aa",
+      "bytes": 10198
+    },
+    {
+      "path": "scripts/apply_community_patch.py",
+      "sha256": "8b71a73ae99376272b05c102b47e32bc14bac891ef6dd550523abf79a6778f4a",
+      "bytes": 2766
+    },
+    {
+      "path": "scripts/community_server_control.ps1",
+      "sha256": "567aa3dfd23fc5e24aafbf90b228c20444b3a2b7cb1968e3706bbc59b8220901",
+      "bytes": 2359
+    },
+    {
+      "path": "scripts/community_sqlite_backup.py",
+      "sha256": "a1de02c87cdf7a02c3bb606bf760595423a030e64ff42f50767140298b957497",
+      "bytes": 2518
+    },
+    {
+      "path": "scripts/create_community_package.py",
+      "sha256": "b53d724fb060225120cb3fa723893d8ad45adec1210bd93978b0c0b25159836a",
+      "bytes": 80
+    },
+    {
+      "path": "scripts/create_full_community_release.py",
+      "sha256": "7f0a868ce2fd43e6483c2c28baa3b8111b2500e3e9073343a255acf1c615303b",
+      "bytes": 3132
+    },
+    {
+      "path": "scripts/create_scorer_package.py",
+      "sha256": "6b0a74dddf58bea935f83ac84b50b428d560101c1d18d9c71829338994055540",
+      "bytes": 77
+    },
+    {
+      "path": "scripts/create_travel_package.py",
+      "sha256": "7c93faf5b005cee622c7dc8c36776f1e3b3b8957c6b336ce9b310e1704df7384",
+      "bytes": 77
+    },
+    {
+      "path": "scripts/package_core.py",
+      "sha256": "c4062dd306062f3f7bdf1fab329ee70c6c5ad05cff787c31fba370627c2d48e1",
+      "bytes": 5407
+    },
+    {
+      "path": "scripts/verify_scorer_manifest.py",
+      "sha256": "8ac8e3c1ca036064867ebb5ca0b1cf2e349571831481d992eaafd455748689c6",
+      "bytes": 9608
+    },
+    {
+      "path": "docs/COMMUNITY_FULL_PRODUCTION_DEPLOYMENT_RUNBOOK.md",
+      "sha256": "ef3843fa117e91ca3e137e5c30d5e7fd00e82b3b6e2c6869e6833b497551557a",
+      "bytes": 6279
+    },
+    {
+      "path": "docs/COMMUNITY_PACKAGING_FIX_RUNBOOK.md",
+      "sha256": "9820bc1c593529eaa510cd65bc05b77235b3a7e533373abe36fbe600f8b20e76",
+      "bytes": 1403
+    },
+    {
+      "path": "docs/COMMUNITY_SPINOUT_MARKET_DECOMMISSION_RUNBOOK.md",
+      "sha256": "6b3fa6beadfbae8765eb712af3bdac459d377984f38150afc79e30e6a1e8218b",
+      "bytes": 6132
+    },
+    {
+      "path": "docs/SCORER_FIDELITY_EXCEPTION_RUNBOOK.md",
+      "sha256": "cc8308354fce73265ab7c2822f5174248a214270e2d3731b0939fabbe555ba48",
+      "bytes": 2893
+    },
+    {
+      "path": "docs/SCORER_MANIFEST_HOTPATCH_RUNBOOK.md",
+      "sha256": "d84207814cd7d39590fdc051d23622f8b1e1e41a9f4570c58d85e3c276367d08",
+      "bytes": 3329
+    },
+    {
+      "path": "docs/SCORER_VERIFIER_WINDOWS_FIX_RUNBOOK.md",
+      "sha256": "ba7693af0d7df607e94760a9253c47f6b5c3212ed4cb70ddcf9c8d696dee730c",
+      "bytes": 2389
+    },
+    {
+      "path": "docs/START_SCRIPT_FIX.md",
+      "sha256": "e2f8ea6a3d8e1a70c74ee5722da6b5da4660662fcb428721175a3d7fffa95975",
+      "bytes": 384
+    },
+    {
+      "path": "docs/START_SCRIPT_RUNBOOK.md",
+      "sha256": "257a063dfc0a004d9135368927b9af22ce26d268e72e07fe632c9015139f33dd",
+      "bytes": 840
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "9ac899b7d6c68bc6ba94849c1f626618186d961b86bd766af9fda48698314160",
+      "bytes": 318
+    }
+  ],
+  "database_included": false
+}

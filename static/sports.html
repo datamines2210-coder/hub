@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d2b4e">
+  <title>Indian Family Community | Bringing People Together</title>
+  <style>
+    :root{--ink:#12233b;--muted:#5c6b80;--cream:#f6f8fb;--paper:#fff;--navy:#0d2b4e;--navy-2:#123a68;--lime:#c6ea6b;--coral:#ef6a4c;--gold:#f6b23f;--line:#e2e7f0;--shadow:0 18px 45px #0d2b4e1f}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:15px/1.55 'Segoe UI',Arial,sans-serif}a{text-decoration:none;color:inherit}button{font:inherit;cursor:pointer}.shell{max-width:1200px;margin:auto;padding:0 28px}
+    .topbar{background:var(--navy);color:#dce8f7;font:12px Arial,sans-serif;letter-spacing:.06em}.topbar .shell{display:flex;justify-content:space-between;padding:10px 28px}.topbar span:last-child{color:var(--gold)}
+    header{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20}header .shell{display:flex;align-items:center;justify-content:space-between;padding:18px 28px}.brand{font-size:20px;font-weight:800;line-height:1;color:var(--navy)}.brand small{display:block;color:var(--coral);font:10px Arial,sans-serif;letter-spacing:.14em;margin-top:6px;text-transform:uppercase}.nav{display:flex;align-items:center;gap:22px;font:13px Arial,sans-serif;color:var(--muted)}.nav a:hover{color:var(--coral)}.back{border:1px solid var(--line);border-radius:5px;padding:9px 13px;color:var(--navy);font-weight:700}
+    .hero{background:linear-gradient(120deg,#0d2b4e 0%,#123a68 55%,#1c4d86 100%);color:#fff;overflow:hidden;position:relative}.hero .shell{min-height:420px;display:flex;align-items:center;position:relative;z-index:1}.hero-copy{max-width:640px;padding:60px 0}.eyebrow{color:var(--lime);font:800 11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase}.hero h1{font-size:clamp(34px,5vw,58px);line-height:1.02;letter-spacing:-.03em;margin:16px 0}.slogan{color:var(--gold);font-weight:800;font-size:19px;margin:0 0 18px}.hero p{color:#cfe0f5;font-size:16px;max-width:520px;margin:0 0 26px}.actions{display:flex;gap:12px;flex-wrap:wrap}.button{display:inline-block;border:0;border-radius:6px;padding:13px 19px;font:800 13px Arial,sans-serif}.button.primary{background:var(--coral);color:#fff}.button.light{background:#fff;color:var(--navy)}.hero-glow{position:absolute;right:-60px;top:-60px;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,#ffffff22,transparent 70%)}
+    section{padding:64px 0}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:26px}.section-heading h2{font-size:31px;line-height:1.05;margin:0;color:var(--navy);letter-spacing:-.02em}.section-heading p{color:var(--muted);margin:0;max-width:440px;font-size:13.5px}
+    .chip-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:26px}.chip{border:1px solid var(--line);background:#fff;border-radius:99px;padding:10px 17px;font-weight:700;font-size:13px;color:var(--navy);display:flex;align-items:center;gap:7px}.chip.active{background:var(--navy);color:#fff;border-color:var(--navy)}
+    .communities{background:var(--paper)}.community-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.community-card{border:1px solid var(--line);border-radius:10px;padding:20px;background:#fff;text-align:left;transition:transform .2s,box-shadow .2s}.community-card:hover,.community-card.active{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--navy)}.community-card .icon{font-size:30px}.community-card b{display:block;margin:10px 0 4px;font-size:15px}.community-card span{color:var(--muted);font-size:12px}
+    .create-band{margin-top:18px;border-radius:10px;padding:22px 26px;background:linear-gradient(100deg,#eef4ff,#fdf3e4);border:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.create-band h3{margin:0 0 5px;color:var(--navy);font-size:19px}.create-band p{margin:0;color:var(--muted);font-size:13px}
+    .spotlight{background:#0f2f54;color:#fff}.spotlight .section-heading h2{color:#fff}.spotlight .section-heading p{color:#b9cae2}
+    .spot-panel{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;background:#123a68;border-radius:12px;padding:30px;border:1px solid #ffffff17}
+    .spot-panel h3{margin:0 0 6px;font-size:26px}.spot-panel .tag{color:var(--lime);font:800 11px Arial;letter-spacing:.12em;text-transform:uppercase}
+    .bullet-list{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}.bullet-list li{display:flex;gap:10px;color:#dbe6f5;font-size:13.5px;align-items:flex-start}.bullet-list li:before{content:'✓';color:var(--lime);font-weight:800}
+    .spot-tools{background:#0d2b4e;border-radius:10px;padding:20px;border:1px solid #ffffff17}.spot-tools h4{margin:0 0 10px;font-size:14px;color:var(--gold)}.spot-tools a.button{margin-top:6px}
+    .solutions-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.solution{border:1px solid var(--line);background:#fff;border-radius:10px;padding:22px;transition:transform .2s,box-shadow .2s}.solution:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.solution .icon{font-size:28px}.solution h3{font-size:17px;margin:12px 0 6px;color:var(--navy)}.solution p{color:var(--muted);font-size:13px;margin:0 0 10px}.solution a{color:var(--coral);font-weight:800;font-size:12.5px}
+    .events{background:var(--paper)}.event-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.event{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}.event .thumb{height:96px;display:flex;align-items:center;justify-content:center;font-size:34px;background:linear-gradient(120deg,#eef4ff,#fdf3e4)}.event .body{padding:16px}.event small{color:var(--coral);font-weight:800;text-transform:uppercase;letter-spacing:.06em;font-size:10.5px}.event h3{margin:8px 0 6px;font-size:15px;color:var(--navy)}.event p{margin:0;color:var(--muted);font-size:12.5px}
+    .wellness{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.wellness-card{border-radius:10px;padding:24px;color:#fff}.wellness-card:nth-child(1){background:linear-gradient(120deg,#1c8a5e,#0d2b4e)}.wellness-card:nth-child(2){background:linear-gradient(120deg,#c1442e,#0d2b4e)}.wellness-card h3{margin:0 0 8px;font-size:20px}.wellness-card p{margin:0 0 14px;color:#e6eefa;font-size:13.5px}.wellness-card .button{background:#fff;color:var(--navy)}
+    .community-band{background:#0f2f54;color:#fff}.stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:28px}.stat{text-align:center}.stat b{display:block;font-size:30px;color:var(--gold)}.stat span{color:#b9cae2;font-size:12px}
+    .contact{background:#f4e9d3}.contact .shell{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}.contact h2{font-size:29px;margin:0 0 8px;color:var(--navy)}.contact p{color:var(--muted);margin:0}
+    .footer{background:var(--navy);color:#a9bfd9;padding:24px 0;font-size:12px}.footer .shell{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer a{color:#fff}
+    @media(max-width:900px){.community-grid{grid-template-columns:repeat(2,1fr)}.solutions-grid{grid-template-columns:repeat(2,1fr)}.event-grid{grid-template-columns:1fr 1fr}.spot-panel{grid-template-columns:1fr}.stat-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:620px){.nav a:not(.back){display:none}.hero .shell{min-height:0;padding:40px 0}.community-grid,.solutions-grid,.event-grid,.wellness{grid-template-columns:1fr}.contact .shell{display:block}.footer .shell{display:block}.footer .shell a{display:block;margin-top:8px}}
+  .back.market-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 18px;border:1px solid #10382C;border-radius:9px;background:#10382C;color:#fff;font:800 13px Arial,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(16,56,44,.2);transition:background .18s ease,transform .18s ease,box-shadow .18s ease;white-space:nowrap}.nav a.back.market-link:hover{background:#1B5945;color:#fff;transform:translateY(-2px);box-shadow:0 7px 18px rgba(16,56,44,.3)}.back.market-link:focus-visible{outline:3px solid #f7c66b;outline-offset:3px}.back.market-link svg{width:16px;height:16px;flex:none}@media(prefers-reduced-motion:reduce){.back.market-link{transition:none}.nav a.back.market-link:hover{transform:none}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="shell"><span>Learn. Build. Grow.</span><span>Community-powered sport, for every level</span></div></div>
+  <header><div class="shell"><a class="brand" href="/">{{BRAND_NAME}}<small>Everyday, your way</small></a>
+    <nav class="nav" aria-label="Sport navigation">
+      <a href="#communities">Communities</a>
+      <a href="#solutions">Solutions</a>
+      <a href="#badminton">Badminton</a>
+      <a href="#events">Events &amp; blogs</a>
+      <a href="#contact">Contact</a>
+      <a class="back market-link" href="/" data-market-link aria-label="Visit Indian Family Market"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l1 12H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg><span>Market</span></a>
+    </nav>
+  </div></header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-glow"></div>
+      <div class="shell"><div class="hero-copy">
+        <div class="eyebrow">Sport, the community way</div>
+        <h1>A dynamic home for players, coaches &amp; fans.</h1>
+        <p class="slogan">Learn, build and grow — with community learning &amp; engagement.</p>
+        <p>Latest events and blogs, sport-specific communities, expert-picked gear, health drinks, injury solutions and pro tools — all in one place, tuned to how you play.</p>
+        <div class="actions">
+          <a class="button primary" href="#communities">Join a community</a>
+          <a class="button light" href="#badminton">Explore Badminton hub</a>
+        </div>
+      </div></div>
+    </section>
+
+    <section class="communities" id="communities">
+      <div class="shell">
+        <div class="section-heading"><div><h2>Create or join a community</h2><p>Explore communities for sports, travel and shared interests.</p></div></div>
+        <div class="community-grid" id="communityGrid"></div>
+        <div class="create-band">
+          <div><h3>Don't see your community?</h3><p>Create a new community, customize its details, and invite others to join.</p></div>
+          <button class="button primary" onclick="openCommunityForm()">Create a community</button>
+        </div>
+        <div id="communityFormPanel" hidden style="margin-top:18px;padding:22px;border:1px solid #d5dce8;border-radius:12px;background:white">
+          <h3>Create a community</h3>
+          <form id="newCommunityForm" style="display:grid;gap:12px;max-width:620px">
+            <label>Community name <input name="name" required minlength="2" maxlength="80" placeholder="e.g. Hiking Club" style="width:100%;padding:10px"></label>
+            <label>Category <select name="category" style="width:100%;padding:10px"><option>Sports</option><option>Travel</option><option>Learning</option><option>Wellness</option><option>Other</option></select></label>
+            <label>Icon (emoji) <input name="icon" maxlength="10" value="🌟" style="width:100%;padding:10px"></label>
+            <label>Short description <input name="tag" required maxlength="160" placeholder="What is this community about?" style="width:100%;padding:10px"></label>
+            <div><button class="button primary" type="submit">Create community</button> <button class="button" type="button" onclick="document.getElementById('communityFormPanel').hidden=true">Cancel</button></div>
+            <p id="communityFormMessage" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="spotlight" id="spotlight">
+      <div class="shell">
+        <div class="section-heading"><div><h2>Sport spotlight</h2><p>Tap a sport above to change the spotlight below.</p></div></div>
+        <div class="spot-panel">
+          <div>
+            <div class="tag" id="spotTag">Racquet sport</div>
+            <h3 id="spotTitle">Badminton</h3>
+            <p id="spotDesc" style="color:#cfe0f5">Engage and play with advanced and professional players, and level up with structured singles and doubles coaching.</p>
+            <ul class="bullet-list" id="spotBullets"></ul>
+          </div>
+          <div class="spot-tools">
+            <h4>Tools &amp; software</h4>
+            <p style="color:#cfe0f5;font-size:13px;margin:0 0 6px">Track live scores, matches and stats with our scorer app.</p>
+            <a class="button primary" href="/scorer" id="spotToolLink">Open Scorer app</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="solutions">
+      <div class="shell">
+        <div class="section-heading"><div><h2>Best sports solutions, by category</h2><p>Everything a player needs — gear, coaching, repairs and fitness — organised sport by sport.</p></div></div>
+        <div class="solutions-grid">
+          <article class="solution"><div class="icon">🏸</div><h3>Badminton</h3><p>Advanced play, singles &amp; doubles technique, gear, stringing, shoes and scorer tools.</p><a href="#badminton">View Badminton hub →</a></article>
+          <article class="solution"><div class="icon">🏏</div><h3>Cricket</h3><p>Nets, coaching clinics, bat &amp; kit fittings, and local league scheduling.</p><a href="#communities">View community →</a></article>
+          <article class="solution"><div class="icon">⚽</div><h3>Football</h3><p>Academies, boot fittings, five-a-side leagues and fitness conditioning.</p><a href="#communities">View community →</a></article>
+          <article class="solution"><div class="icon">🎾</div><h3>Tennis</h3><p>Racquet stringing, technique clinics, and doubles partner matching.</p><a href="#communities">View community →</a></article>
+          <article class="solution"><div class="icon">🥒</div><h3>Pickleball</h3><p>Beginner meetups, paddle guides and courts near you.</p><a href="#communities">View community →</a></article>
+          <article class="solution"><div class="icon">🏊</div><h3>Swimming</h3><p>Stroke correction, gear and recovery routines for every stroke.</p><a href="#communities">View community →</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="events" id="events">
+      <div class="shell">
+        <div class="section-heading"><div><h2>Latest events &amp; blogs</h2><p>Fresh from the community — tournaments, technique breakdowns and gear reviews.</p></div></div>
+        <div class="event-grid">
+          <article class="event"><div class="thumb">🏆</div><div class="body"><small>Event</small><h3>City Badminton Open — Registrations live</h3><p>Singles &amp; doubles draws for all skill levels, this weekend.</p></div></article>
+          <article class="event"><div class="thumb">📝</div><div class="body"><small>Blog</small><h3>5 drills to sharpen your doubles rotation</h3><p>Court-tested routines from certified coaches.</p></div></article>
+          <article class="event"><div class="thumb">🎽</div><div class="body"><small>Community</small><h3>New pickleball meetup starting near you</h3><p>Join beginners and intermediates every Saturday morning.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="wellness">
+      <div class="shell">
+        <div class="section-heading"><div><h2>Health, recovery &amp; performance</h2><p>Stay fuelled, prevent injuries and recover faster.</p></div></div>
+        <div class="wellness">
+          <div class="wellness-card"><h3>Health &amp; performance drinks</h3><p>Electrolyte blends and recovery drinks picked for endurance and quick recovery between games.</p><a class="button" href="#solutions">Shop health drinks</a></div>
+          <div class="wellness-card"><h3>Injury prevention &amp; solutions</h3><p>Guided fitness routines, physio consultations and strapping/support gear to keep you playing longer.</p><a class="button" href="#badminton">Explore injury care</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="community-band">
+      <div class="shell">
+        <div class="stat-grid">
+          <div class="stat"><b>12+</b><span>Sport communities</span></div>
+          <div class="stat"><b>500+</b><span>Coaching &amp; technique blogs</span></div>
+          <div class="stat"><b>Weekly</b><span>Live events &amp; meetups</span></div>
+          <div class="stat"><b>1</b><span>Free scorer app</span></div>
+        </div>
+        <div class="section-heading" style="margin-bottom:0"><div><h2 style="color:#fff">Learn, build and grow together</h2><p style="color:#b9cae2">A community built by players, for players — share progress, ask for advice, and celebrate wins.</p></div></div>
+      </div>
+    </section>
+
+    <section class="badminton" id="badminton">
+      <div class="shell">
+        <div class="section-heading"><div><h2>Badminton hub</h2><p>Everything a badminton player needs, from first rally to ranked matches.</p></div></div>
+        <div class="solutions-grid">
+          <article class="solution"><div class="icon">🤝</div><h3>Play with the best</h3><p>Engage and play with advanced and professional players in curated sessions.</p></article>
+          <article class="solution"><div class="icon">📘</div><h3>Learn technique</h3><p>Learn basic and advanced technique for both singles and doubles play.</p></article>
+          <article class="solution"><div class="icon">🛍️</div><h3>Gear &amp; consultation</h3><p>Buy the right sports gear, apparel and get 1:1 gear consultation.</p></article>
+          <article class="solution"><div class="icon">🏸</div><h3>Rackets, bought &amp; repaired</h3><p>Buy new rackets or get yours restrung and repaired by experts.</p></article>
+          <article class="solution"><div class="icon">🧵</div><h3>Strings, shoes &amp; shuttles</h3><p>Shop strings, court shoes and shuttle boxes suited to your level.</p></article>
+          <article class="solution"><div class="icon">💪</div><h3>Fitness &amp; maintenance</h3><p>Learn how to maintain match fitness with guided routines.</p></article>
+        </div>
+        <div class="create-band">
+          <div><h3>Download software &amp; tools</h3><p>Score, track and analyse your matches with our free Scorer app.</p></div>
+          <a class="button primary" href="/scorer">Open /scorer</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="shell">
+        <div><h2>Ready to play?</h2><p>Join a community, book a session, or reach out with questions.</p></div>
+        <a class="button primary" href="https://pages.razorpay.com/ssbglr" target="_blank" rel="noreferrer">Contact us</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="shell"><span>© 2026 {{BRAND_NAME}} · A The Indian Family project</span><a href="/">Return to the grocery market</a></div></footer>
+
+  <script>
+    const SPORTS = [
+      {key:'badminton', icon:'🏸', name:'Badminton', tag:'Racquet sport', desc:'Engage and play with advanced and professional players, and level up with structured singles and doubles coaching.', tool:'/scorer', toolLabel:'Open Scorer app', bullets:[
+        'Engage and play with advanced and professional players',
+        'Learn basic and technique about singles and doubles',
+        'Buy right sports gear, wear and consultation',
+        'Buy and repair rackets',
+        'Buy strings, shoes and shuttle boxes',
+        'Learn how to maintain fitness',
+        'Download software and tools (/scorer)'
+      ]},
+      {key:'cricket', icon:'🏏', name:'Cricket', tag:'Bat & ball sport', desc:'Nets, coaching clinics and local league scheduling for every skill level.', tool:'#communities', toolLabel:'Find a net near you', bullets:[
+        'Join nets and coaching clinics near you',
+        'Get bat, pad and kit fitting advice',
+        'Book umpires and grounds for local matches',
+        'Track team stats and league standings'
+      ]},
+      {key:'football', icon:'⚽', name:'Football', tag:'Team sport', desc:'Academies, boot fittings and five-a-side leagues to keep you match fit.', tool:'#communities', toolLabel:'Join a five-a-side league', bullets:[
+        'Join academies and weekend five-a-side leagues',
+        'Get boot fittings and kit consultation',
+        'Follow fitness and conditioning programs',
+        'Connect with local coaches and teams'
+      ]},
+      {key:'tennis', icon:'🎾', name:'Tennis', tag:'Racquet sport', desc:'Stringing, technique clinics and doubles partner matching.', tool:'#communities', toolLabel:'Find a doubles partner', bullets:[
+        'Book stringing and racket servicing',
+        'Learn singles and doubles technique from coaches',
+        'Get matched with a doubles partner nearby',
+        'Track match history and rankings'
+      ]},
+      {key:'pickleball', icon:'🥒', name:'Pickleball', tag:'Fast-growing paddle sport', desc:'Beginner meetups, paddle guides and courts near you.', tool:'#communities', toolLabel:'Join a beginner meetup', bullets:[
+        'Join beginner-friendly meetups every week',
+        'Get paddle and gear buying guidance',
+        'Find courts and open-play slots near you',
+        'Learn rules and scoring fast'
+      ]},
+      {key:'swimming', icon:'🏊', name:'Swimming', tag:'Endurance sport', desc:'Stroke correction, gear and recovery routines for every stroke.', tool:'#communities', toolLabel:'Book a stroke clinic', bullets:[
+        'Get stroke correction from certified coaches',
+        'Shop suits, goggles and training gear',
+        'Follow endurance and recovery routines',
+        'Join open-water and pool meetups'
+      ]}
+    ];
+
+    const escapeHtml = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+    function openCommunityForm(){ const panel=document.getElementById('communityFormPanel');panel.hidden=false;panel.scrollIntoView({behavior:'smooth'});panel.querySelector('input').focus(); }
+    async function loadCommunities(){
+      try {
+        const response=await fetch('/api/sports/communities');
+        if(!response.ok) throw new Error('Unable to load communities');
+        const data=await response.json();
+        for(const item of data.items || []){
+          if(SPORTS.some(s=>s.key===item.key)) continue;
+          SPORTS.push({key:item.key,name:item.name,icon:item.icon||'🌟',tag:item.tag||'Community',desc:item.tag||'Explore this community',tool:'#communities',toolLabel:'Explore communities',bullets:['Meet members and share experiences']});
+        }
+        renderCommunities();
+    loadCommunities();
+      } catch(err){ console.warn('Community list unavailable',err); }
+    }
+    document.getElementById('newCommunityForm').addEventListener('submit', async event=>{
+      event.preventDefault();const form=event.currentTarget;const message=document.getElementById('communityFormMessage');const button=form.querySelector('[type=submit]');
+      const values=Object.fromEntries(new FormData(form));button.disabled=true;message.textContent='Creating community…';
+      try{
+        const response=await fetch('/api/sports/communities/public',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(values)});
+        const result=await response.json();
+        if(!response.ok) throw new Error(typeof result.detail==='string'?result.detail:'Unable to create community');
+        message.textContent='Community created successfully.';form.reset();await loadCommunities();
+      }catch(err){message.textContent=err.message;}finally{button.disabled=false;}
+    });
+    function renderCommunities(){
+      const grid = document.getElementById('communityGrid');
+      grid.innerHTML = SPORTS.map(s => `<button class="community-card" data-key="${escapeHtml(s.key)}" onclick="selectSport('${escapeHtml(s.key)}')"><div class="icon">${escapeHtml(s.icon)}</div><b>${escapeHtml(s.name)}</b><span>${escapeHtml(s.tag)}</span></button>`).join('');
+    }
+
+    function selectSport(key){
+      const sport = SPORTS.find(s => s.key === key) || SPORTS[0];
+      document.getElementById('spotTag').textContent = sport.tag;
+      document.getElementById('spotTitle').textContent = sport.name;
+      document.getElementById('spotDesc').textContent = sport.desc;
+      document.getElementById('spotBullets').innerHTML = sport.bullets.map(b => `<li>${escapeHtml(b)}</li>`).join('');
+      const toolLink = document.getElementById('spotToolLink');
+      toolLink.href = sport.tool;
+      toolLink.textContent = sport.toolLabel;
+      document.querySelectorAll('.community-card').forEach(el => el.classList.toggle('active', el.dataset.key === key));
+      document.getElementById('spotlight').scrollIntoView({behavior:'smooth', block:'start'});
+    }
+
+    renderCommunities();
+    loadCommunities();
+    document.querySelector('.community-card') && (document.querySelector('.community-card').classList.add('active'));
+  </script>
+<script>
+(function(){
+  var marketUrl = (window.location.hostname === '127.0.0.1' || window.location.hostname === 'localhost')
+    ? 'http://127.0.0.1:8020/' : 'https://theindianfamily.shop/';
+  document.querySelectorAll('[data-market-link]').forEach(function(a){a.href=marketUrl;});
+})();
+</script>
+</body>
+</html>
